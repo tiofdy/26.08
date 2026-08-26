@@ -1,0 +1,97 @@
+:root {
+    --pink-30praum: #ff0055;
+    --dark-bg: #0d0d0d;
+    --dark-card: #141414;
+    --dark-border: #262626;
+    --gray-text: #a0a0a0;
+}
+
+body {
+    background-color: var(--dark-bg);
+    color: #ffffff;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.text-pink {
+    color: var(--pink-30praum) !important;
+}
+
+.text-gray {
+    color: var(--gray-text) !important;
+}
+
+.bg-dark-custom {
+    background-color: var(--dark-card) !important;
+}
+
+.border-pink {
+    border-color: var(--pink-30praum) !important;
+}
+
+.btn-pink {
+    background-color: var(--pink-30praum);
+    color: #ffffff;
+    font-weight: bold;
+    border: none;
+    transition: all 0.3s ease;
+}
+
+.btn-pink:hover {
+    background-color: #d40047;
+    color: #ffffff;
+    box-shadow: 0 0 15px rgba(255, 0, 85, 0.5);
+}
+
+.btn-outline-pink {
+    border: 2px solid var(--pink-30praum);
+    color: #ffffff;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.btn-outline-pink:hover {
+    background-color: var(--pink-30praum);
+    color: #ffffff;
+    box-shadow: 0 0 15px rgba(255, 0, 85, 0.4);
+}
+
+.card-custom {
+    background-color: var(--dark-card);
+    border: 1px solid var(--dark-border);
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+}
+
+.card-evento {
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.card-evento:hover {
+    transform: translateY(-5px);
+    border-color: var(--pink-30praum);
+}
+
+.form-control-dark {
+    background-color: #000000;
+    border: 1px solid var(--dark-border);
+    color: #ffffff;
+}
+
+.form-control-dark:focus {
+    background-color: #000000;
+    border-color: var(--pink-30praum);
+    color: #ffffff;
+    box-shadow: 0 0 0 0.25rem rgba(255, 0, 85, 0.25);
+}
+
+/* Customizar input range */
+input[type=range]::-webkit-slider-thumb {
+    background: var(--pink-30praum);
+}
+
+.badge-categoria {
+    background-color: var(--pink-30praum);
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
